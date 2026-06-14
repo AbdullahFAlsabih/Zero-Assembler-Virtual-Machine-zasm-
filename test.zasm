@@ -1,0 +1,15 @@
+LDI R0, 10      ; R0 = 10                 (IP = 0)
+LDI R1, 5       ; R1 = 5                  (IP = 3)
+ADR R0, 2       ; R0 = 10 + 2 = 12        (IP = 6)
+SUR R1, 1       ; R1 = 5 - 1 = 4          (IP = 9)
+INC R0          ; R0 = 13                 (IP = 12)
+DEC R1          ; R1 = 3                  (IP = 15)
+ADD 10, 5       ; OUTPUT = 15             (IP = 18)
+SUB 10, 5       ; OUTPUT = 5              (IP = 21)
+MUL 10, 5       ; OUTPUT = 50             (IP = 24)
+DIV 10, 5       ; OUTPUT = 2              (IP = 27)
+MOD 10, 3       ; OUTPUT = 1              (IP = 30)
+STI 0, 99       ;
+LDM R2, 0       ;
+PUSH 42         ;
+POP R3          ;
